@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080706">
+    <meta name="description" content="A special New Year celebration. Welcome 2027!">
+    <title>ÉCLAT — New Year 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="fireworks"></canvas>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="grain"></div>
+
+    <!-- CINEMATIC INTRO SEQUENCE -->
+    <section id="introSequence" class="intro-sequence" aria-hidden="true">
+        <div class="intro-vignette"></div>
+        <div class="intro-orbit orbit-one"></div>
+        <div class="intro-orbit orbit-two"></div>
+        <div class="intro-copy">
+            <p class="intro-kicker">THE FINAL MOMENTS OF 2026</p>
+            <div id="countdownNumber" class="countdown-number">3</div>
+            <p id="countdownCaption" class="countdown-caption">A NEW CHAPTER IS WAITING</p>
+            <div class="intro-rule"><span></span><i>✦</i><span></span></div>
+            <h2 id="introFinale" class="intro-finale">WELCOME TO <strong>2027</strong></h2>
+            <p class="intro-subline">MAY THIS YEAR BE YOUR MOST BEAUTIFUL ONE YET.</p>
+        </div>
+        <div class="intro-corner intro-corner-left">ÉCLAT <span>·</span> 2027</div>
+        <div class="intro-corner intro-corner-right">A MOMENT TO REMEMBER</div>
+    </section>
+
+    <main id="welcomeScreen" class="screen active">
+        <div class="top-label"><span class="gold-line"></span>A NEW BEGINNING AWAITS<span class="gold-line"></span></div>
+        <div class="welcome-content">
+            <p class="eyebrow">THE CELEBRATION BEGINS</p>
+            <h1 class="main-title">Happy New<br><span>Year</span><span class="year">2027</span></h1>
+            <p class="welcome-description">A new chapter. A fresh beginning.<br>A thousand reasons to hope.</p>
+            <button id="enterButton" class="gold-button"><span>ENTER THE CELEBRATION</span><span class="button-arrow">↗</span></button>
+        </div>
+        <div class="welcome-footer"><span>GOODBYE 2026</span><span class="footer-star">✦</span><span>HELLO 2027</span></div>
+    </main>
+
+    <main id="nameScreen" class="screen">
+        <div class="top-label"><span class="gold-line"></span>YOUR MOMENT BEGINS HERE<span class="gold-line"></span></div>
+        <div class="name-content">
+            <p class="eyebrow">A PERSONAL CELEBRATION</p>
+            <h2 class="section-title">First, let's make<br>this <span>personal.</span></h2>
+            <p class="name-description">Every new year deserves a special message.<br>Tell us your name to reveal yours.</p>
+            <form id="nameForm">
+                <label for="guestName">YOUR NAME</label>
+                <input type="text" id="guestName" placeholder="Enter your name..." maxlength="40" autocomplete="given-name" required>
+                <p id="formError" class="form-error"></p>
+                <button type="submit" class="gold-button"><span>REVEAL MY MESSAGE</span><span class="button-arrow">↗</span></button>
+            </form>
+            <p class="privacy-note">✦ A little surprise, made just for you.</p>
+        </div>
+        <button class="back-button" id="backButton">← BACK</button>
+    </main>
+
+    <main id="messageScreen" class="screen">
+        <div class="celebration-content">
+            <div class="celebration-label">✦ A NEW CHAPTER BEGINS ✦</div>
+            <p class="greeting-small">HAPPY NEW YEAR,</p>
+            <h1 id="personalName" class="personal-name">YOUR NAME</h1>
+            <div class="gold-divider"><span></span>✦<span></span></div>
+            <div class="message-card">
+                <p class="message-heading">YOUR 2027 WISH</p>
+                <p id="personalMessage" class="personal-message">May this new year bring you endless happiness, beautiful opportunities and countless blessings.</p>
+            </div>
+            <h2 class="big-year">2027</h2>
+            <p class="closing-message">Here's to new beginnings and beautiful memories.</p>
+            <div class="celebration-actions">
+                <button id="celebrateAgain" class="gold-button"><span>CELEBRATE AGAIN</span><span class="button-arrow">✦</span></button>
+                <button id="changeName" class="text-button">TRY ANOTHER NAME</button>
+            </div>
+        </div>
+        <div class="message-footer">MADE WITH LOVE · WELCOME 2027</div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
